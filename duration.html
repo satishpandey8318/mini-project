@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Subject Duration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+    }
+
+    /* Section */
+    .subject-duration {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .subject-duration h2 {
+      font-size: 34px;
+      color: #0f172a;
+      margin-bottom: 10px;
+    }
+
+    .subject-duration p {
+      color: #475569;
+      margin-bottom: 50px;
+      font-size: 16px;
+    }
+
+    /* Grid */
+    .duration-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    /* Card */
+    .duration-card {
+      background: #ffffff;
+      padding: 30px 25px;
+      border-radius: 16px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .duration-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 5px;
+      width: 100%;
+      background: linear-gradient(90deg, #2563eb, #38bdf8);
+    }
+
+    .duration-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    .duration-card h3 {
+      font-size: 22px;
+      color: #1e293b;
+      margin-bottom: 10px;
+    }
+
+    .duration-card span {
+      display: inline-block;
+      background: #eff6ff;
+      color: #2563eb;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .duration-card ul {
+      list-style: none;
+      margin-top: 10px;
+      text-align: left;
+    }
+
+    .duration-card ul li {
+      color: #475569;
+      font-size: 14px;
+      padding: 6px 0;
+    }
+
+    .duration-card ul li::before {
+      content: "✔";
+      color: #22c55e;
+      margin-right: 8px;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .subject-duration h2 {
+        font-size: 28px;
+      }
+
+
+    }
+  </style>
+</head>
+
+<body>
+  <!-- start navbar section -->
+  <header class="section-navbar">
+    <div class="container">
+      <div class="brand">
+        <a href="#index.html">
+          <img
+            src="https://png.pngtree.com/png-clipart/20250206/original/pngtree-hello-spring-text-logo-green-color-png-image_20370532.png"
+            alt="brand image">
+        </a>
+      </div>
+
+      <nav class="navbar">
+        <ul>
+          <li class="nav-items"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-items"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-items"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-items"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-items"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- end navbar section -->
+
+  <!-- Subject Wise Duration -->
+  <section class="subject-duration">
+    <h2>Subject-Wise Course Duration</h2>
+    <p>Modern learning plans designed for each technology.</p>
+
+    <div class="duration-grid">
+
+      <div class="duration-card">
+        <h3>HTML & CSS</h3>
+        <span>1 – 1.5 Months</span>
+        <ul>
+          <li>HTML5 fundamentals</li>
+          <li>CSS3 & Flexbox</li>
+          <li>Responsive layouts</li>
+        </ul>
+      </div>
+
+      <div class="duration-card">
+        <h3>JavaScript</h3>
+        <span>2 – 3 Months</span>
+        <ul>
+          <li>Core JS concepts</li>
+          <li>DOM & Events</li>
+          <li>Mini projects</li>
+        </ul>
+      </div>
+
+      <div class="duration-card">
+        <h3>Java</h3>
+        <span>3 – 4 Months</span>
+        <ul>
+          <li>OOP & Core Java</li>
+          <li>Collections & JDBC</li>
+          <li>Backend basics</li>
+        </ul>
+      </div>
+
+      <div class="duration-card">
+        <h3>Python</h3>
+        <span>2 – 3 Months</span>
+        <ul>
+          <li>Python fundamentals</li>
+          <li>Data handling</li>
+          <li>Automation basics</li>
+        </ul>
+      </div>
+
+      <div class="duration-card">
+        <h3>React</h3>
+        <span>2 – 3 Months</span>
+        <ul>
+          <li>Components & Hooks</li>
+          <li>State management</li>
+          <li>Project-based learning</li>
+        </ul>
+      </div>
+
+      <div class="duration-card">
+        <h3>AI & Machine Learning</h3>
+        <span>4 – 6 Months</span>
+        <ul>
+          <li>ML fundamentals</li>
+          <li>Python for AI</li>
+          <li>Real-world use cases</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+
+</html>

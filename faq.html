@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- start navbar section -->
+    <header class="section-navbar">
+        <div class="container">
+            <div class="brand">
+                <a href="#index.html">
+                    <img src="https://png.pngtree.com/png-clipart/20250206/original/pngtree-hello-spring-text-logo-green-color-png-image_20370532.png"
+                        alt="brand image">
+                </a>
+            </div>
+
+            <nav class="navbar">
+                <ul>
+                    <li class="nav-items"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-items"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-items"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-items"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-items"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- end navbar section -->
+
+
+    <!-- start blog section -->
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Modern FAQ Section</title>
+
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: "Segoe UI", Tahoma, sans-serif;
+            }
+
+            body {
+                background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+            }
+
+            .faq-section {
+                padding: 80px 20px;
+            }
+
+            .faq-header {
+                text-align: center;
+                max-width: 700px;
+                margin: auto;
+                margin-bottom: 50px;
+            }
+
+            .faq-header h2 {
+                font-size: 36px;
+                color: #0f172a;
+                margin-bottom: 10px;
+            }
+
+            .faq-header p {
+                color: #64748b;
+                font-size: 16px;
+            }
+
+            .faq-grid {
+                max-width: 1100px;
+                margin: auto;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 25px;
+            }
+
+            .faq-card {
+                background: #ffffff;
+                padding: 25px;
+                border-radius: 16px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                position: relative;
+                overflow: hidden;
+            }
+
+            .faq-card::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                height: 5px;
+                width: 100%;
+                background: linear-gradient(90deg, #2563eb, #38bdf8);
+            }
+
+            .faq-card:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+            }
+
+            .faq-card h3 {
+                font-size: 18px;
+                color: #1e40af;
+                margin-bottom: 12px;
+            }
+
+            .faq-card p {
+                font-size: 15px;
+                color: #475569;
+                line-height: 1.7;
+            }
+
+            /* Responsive text tweaks */
+            @media (max-width: 768px) {
+                .faq-header h2 {
+                    font-size: 28px;
+                }
+
+                .faq-header p {
+                    font-size: 15px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <section class="faq-section">
+            <div class="faq-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>
+                    Everything you need to know about our courses, learning process,
+                    and support system.
+                </p>
+            </div>
+
+            <div class="faq-grid">
+
+                <div class="faq-card">
+                    <h3>What courses are available on this platform?</h3>
+                    <p>
+                        We offer industry-focused courses including Web Development, Java,
+                        Python, React, AI, Node.js, and Database technologies.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>Is this platform suitable for beginners?</h3>
+                    <p>
+                        Yes! Our courses start from the basics and gradually move to advanced
+                        topics with real-world examples.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>Do I receive a certificate after completion?</h3>
+                    <p>
+                        Yes, learners receive a certificate after successfully completing the
+                        course and required assessments.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>Can I learn at my own pace?</h3>
+                    <p>
+                        Absolutely. All courses are self-paced, so you can learn anytime,
+                        anywhere, without pressure.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>Are there practical projects included?</h3>
+                    <p>
+                        Yes, each course includes hands-on projects to help you apply your
+                        knowledge and build a strong portfolio.
+                    </p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>How can I contact support?</h3>
+                    <p>
+                        You can reach us through the Contact page or email. Our support team
+                        is always ready to help you.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </body>
+
+    </html>
+
+    <!-- end blog section -->
+
+
+    <!-- contact home section -->
+
+    <div class="section-contact-homepage" id="section-contact-homepage">
+        <div class="container grid grid-two--cols">
+            <div class="contact-content">
+                <h2 class="contact-title">Upgrade the Way You Study</h2>
+                <p>Take part in our free bootcamps and see how we help you grow.</p>
+                <div class="btn">
+                    <a href="duration.html">Course Duration</a>
+                </div>
+            </div>
+            <div class="contact-image">
+                <img src="https://png.pngtree.com/png-vector/20241217/ourmid/pngtree-computer-programmer-3d-icon-isolated-on-a-white-background-featuring-coding-png-image_14783824.png"
+                    alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- contact home section -->
+
+    <!-- start footer section -->
+
+     <footer>
+        <div class="container grid grid-four--cols">
+            <div class="footer-1--div">
+                <div class="logo-brand">
+                    <a href="index.html" class="footer-subheading">Our EduHub</a>
+                </div>
+                <p>&copy; 2026 EduHub - All Rights Reserved. Designed & Developed by Satish Pandey</p>
+
+                <div class="social-footer--icons">
+                    <a href="https://www.instagram.com/satish_pandey_5260/" target="_blank"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-2--div">
+                <p class="footer-subheading">Our Courses</p>
+                <ul>
+                    <li class="nav-items"><a class="nav-link" href="/">HTML</a></li>
+                    <li class="nav-items"><a class="nav-link" href="/">CSS</a></li>
+                    <li class="nav-items"><a class="nav-link" href="/">JAVA</a></li>
+                    <li class="nav-items"><a class="nav-link" href="/">Python</a></li>
+                    <li class="nav-items"><a class="nav-link" href="/">Node js</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-3--div">
+                <p class="footer-subheading">Our Blogs</p>
+                <ul>
+                    <li class="nav-items"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-items"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-items"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-items"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-items"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-4--div">
+                <p class="footer-subheading">Useful Links</p>
+                <ul>
+                    <li class="nav-items"><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li class="nav-items"><a class="nav-link" href="blog.html">Notes</a></li>
+                    <li class="nav-items"><a class="nav-link" href="review.html">Review</a></li>
+                    <li class="nav-items"><a class="nav-link" href="services.html">Learn with Us</a></li>
+                    <li class="nav-items"><a class="nav-link" href="duration.html">Course Duration</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- end footer section -->
+
+</body>
+
+</html>
